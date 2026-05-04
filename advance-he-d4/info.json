@@ -1,0 +1,18 @@
+{
+  "slug": "advance-he-d4",
+  "name": "AdvanceHE Principal Fellowship (PFHEA, D4)",
+  "version": "2024.1",
+  "regulator": "AdvanceHE",
+  "description": "UK Professional Standards Framework — Descriptor 4 (Principal Fellow). Four D4 criteria underpinned by sustained coverage of all 15 PSF dimensions (V1–V5, K1–K5, A1–A5).",
+  "source": "https://www.advance-he.ac.uk/teaching-and-learning/psf",
+  "entry_page": "paths/advance-he-d4",
+  "files": [
+    "paths/advance-he-d4.md",
+    "paths/advance-he-d4-coverage.md",
+    "standards/advance-he-d4.md",
+    "criteria/d4-1.md",
+    "criteria/d4-2.md",
+    "criteria/d4-3.md",
+    "criteria/d4-4.md"
+  ]
+}
