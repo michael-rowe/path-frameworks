@@ -5,7 +5,6 @@ pillar: "CPD"
 pillar_name: "HCPC CPD Standards"
 title: "Seek to ensure CPD benefits the service user"
 criterion_type: evidence
-path: hcpc-cpd
 framework: HCPC-CPD
 ---
 
@@ -28,7 +27,7 @@ The standard most often under-evidenced. Practitioners frequently document perso
 
 ${some(query[[
   from p = tags.page
-  where p.type == "cpd-claim" and p.path == "hcpc-cpd" and p.standard == "4"
+  where p.type == "cpd-claim" and p.framework == "HCPC-CPD" and p.standard == "4"
   order by p.lastModified desc
   select templates.fullPageItem(p)
 ]]) or "_No claim yet for HCPC Standard 4._"}

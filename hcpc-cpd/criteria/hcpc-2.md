@@ -5,7 +5,6 @@ pillar: "CPD"
 pillar_name: "HCPC CPD Standards"
 title: "Demonstrate a mixture of learning activities relevant to current and future practice"
 criterion_type: evidence
-path: hcpc-cpd
 framework: HCPC-CPD
 ---
 
@@ -26,7 +25,7 @@ The operative word is **mixture**. A profile of only conferences, only formal co
 
 ${some(query[[
   from p = tags.page
-  where p.type == "cpd-claim" and p.path == "hcpc-cpd" and p.standard == "2"
+  where p.type == "cpd-claim" and p.framework == "HCPC-CPD" and p.standard == "2"
   order by p.lastModified desc
   select templates.fullPageItem(p)
 ]]) or "_No claim yet for HCPC Standard 2._"}

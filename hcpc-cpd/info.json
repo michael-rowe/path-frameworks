@@ -1,7 +1,7 @@
 {
   "slug": "hcpc-cpd",
   "name": "HCPC CPD Standards",
-  "version": "2024.1",
+  "version": "2024.2",
   "regulator": "Health and Care Professions Council",
   "description": "UK CPD standards for HCPC-registered allied health professions (physiotherapists, OTs, paramedics, dietitians, SLTs, etc.). Five standards on a 2-year audit cycle; 2.5% of registrants randomly audited per cycle.",
   "source": "https://www.hcpc-uk.org/standards/standards-of-continuing-professional-development/",

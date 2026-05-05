@@ -6,6 +6,24 @@ Distributable Path frameworks, installable via the **Path: Add framework** comma
 
 A user runs `Path: Add framework`, picks a framework from the index, and Path downloads each declared file into their space. No manual copying, no hand-encoding YAML.
 
+## Framework vs Path — the mental model
+
+A **Framework** is the externally-defined standards: HCPC publishes the CPD standards, AdvanceHE publishes PSF, UoL publishes the TSPP descriptors. The framework is the *what* — the rules of the game.
+
+A **Path** is *your specific instance of pursuing recognition under that framework*. It has a status, a target date, your own claims, your own timeline. The Path is the *who and when* — you, this attempt, this cycle.
+
+A bundle in this registry installs **both**:
+
+- **Framework files** (`standards/<slug>.md`, `criteria/<slug>-*.md`) — shared documentation; criterion pages query claims by `framework`, not by Path slug, so they're reusable across multiple Path instances.
+- **A Path scaffold** (`paths/<slug>.md`, `paths/<slug>-coverage.md`) — a starter Path tied to that framework, ready for the user to edit.
+
+Most users have one Path per framework and never think about the distinction. But the architecture supports more:
+
+- A user re-applying after a failed attempt creates a *second* Path against the same framework — the criterion pages and standards stay shared; only the new `paths/` scaffold is added.
+- A user starting a new revalidation cycle creates a fresh dated Path (`hcpc-cpd-2026`, `hcpc-cpd-2028`); the framework files are not re-installed.
+
+The Path scaffold in each bundle is just a starter. Users can rename, duplicate, or branch it. The framework files are stable across instances.
+
 ## Repo layout
 
 ```

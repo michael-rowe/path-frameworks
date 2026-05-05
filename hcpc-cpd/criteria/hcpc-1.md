@@ -5,7 +5,6 @@ pillar: "CPD"
 pillar_name: "HCPC CPD Standards"
 title: "Maintain a continuous, up-to-date and accurate record of CPD activities"
 criterion_type: evidence
-path: hcpc-cpd
 framework: HCPC-CPD
 ---
 
@@ -27,7 +26,7 @@ This standard is satisfied by the CPD record itself. If you are using Path with 
 
 ${some(query[[
   from p = tags.page
-  where p.type == "cpd-claim" and p.path == "hcpc-cpd" and p.standard == "1"
+  where p.type == "cpd-claim" and p.framework == "HCPC-CPD" and p.standard == "1"
   order by p.lastModified desc
   select templates.fullPageItem(p)
 ]]) or "_No claim yet for HCPC Standard 1._"}

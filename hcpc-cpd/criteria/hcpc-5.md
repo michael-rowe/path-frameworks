@@ -5,7 +5,6 @@ pillar: "CPD"
 pillar_name: "HCPC CPD Standards"
 title: "On request, present a written profile (CPD evidence) for audit"
 criterion_type: evidence
-path: hcpc-cpd
 framework: HCPC-CPD
 ---
 
@@ -26,7 +25,7 @@ Procedural. Once Path is set up and you can run **Path: Export to PDF** for this
 
 ${some(query[[
   from p = tags.page
-  where p.type == "cpd-claim" and p.path == "hcpc-cpd" and p.standard == "5"
+  where p.type == "cpd-claim" and p.framework == "HCPC-CPD" and p.standard == "5"
   order by p.lastModified desc
   select templates.fullPageItem(p)
 ]]) or "_No claim yet for HCPC Standard 5._"}

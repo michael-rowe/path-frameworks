@@ -5,14 +5,14 @@
       "name": "AdvanceHE Principal Fellowship (PFHEA, D4)",
       "regulator": "AdvanceHE",
       "description": "UK Professional Standards Framework — Descriptor 4 (Principal Fellow)",
-      "version": "2024.1"
+      "version": "2024.2"
     },
     {
       "slug": "hcpc-cpd",
       "name": "HCPC CPD Standards",
       "regulator": "Health and Care Professions Council",
       "description": "UK CPD standards for HCPC-registered allied health professions",
-      "version": "2024.1"
+      "version": "2024.2"
     }
   ]
 }
