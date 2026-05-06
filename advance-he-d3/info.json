@@ -1,0 +1,17 @@
+{
+  "slug": "advance-he-d3",
+  "name": "AdvanceHE Senior Fellowship (SFHEA, D3)",
+  "version": "2024.1",
+  "regulator": "AdvanceHE",
+  "description": "UK Professional Standards Framework — Descriptor 3 (Senior Fellow). Three D3 criteria underpinned by sustained coverage of all 15 PSF dimensions (V1–V5, K1–K5, A1–A5).",
+  "source": "https://www.advance-he.ac.uk/teaching-and-learning/psf",
+  "entry_page": "paths/sfhea",
+  "files": [
+    "paths/sfhea.md",
+    "paths/sfhea-coverage.md",
+    "standards/advance-he-d3.md",
+    "criteria/sfhea-1.md",
+    "criteria/sfhea-2.md",
+    "criteria/sfhea-3.md"
+  ]
+}
