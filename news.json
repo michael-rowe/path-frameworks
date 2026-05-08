@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "announcements": [
+    {
+      "id": "2026-05-09-announcements-feature",
+      "date": "2026-05-09",
+      "severity": "info",
+      "title": "Announcements is live",
+      "body": "Path now fetches news from the framework registry once per session. Updates to bundled frameworks, new framework releases, and important changes will appear here. Click **Setup** in the Workspace section any time you need a quick orientation.",
+      "action": null
+    }
+  ]
+}
